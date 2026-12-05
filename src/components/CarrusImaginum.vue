@@ -55,6 +55,7 @@ class="w-full max-w-md md:max-w-0.5xl lg:max-w-0.05xl "
               :src="`${props.basePath}/${photo}.jpg`"
               class="w-full h-full object-cover"
               :alt="`Imagen ${index + 1} de Sanctvs Pavlvs`"
+              @click=""
               />
             </CardContent>
             </Card>

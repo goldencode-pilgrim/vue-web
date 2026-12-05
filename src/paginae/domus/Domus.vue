@@ -49,6 +49,9 @@ const {totalFavoritos} = storeToRefs(favoritosStore)
   <!-- Este apartado me divide el bloque "fondo-home" que es donde se ubican los links a las otras páginas. -->
   <div class="bg-black flex-gap 4 justify-center ">
  
+  <Button  variant="domus" class="mr-2">
+  <RouterLink to='/canvas'>Canvas</RouterLink>
+  </Button>
      <Dialog
      :open="dialogApertaEst"
      @update:open="dialogApertaEst = $event"

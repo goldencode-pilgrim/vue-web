@@ -7,6 +7,7 @@ import Layaout from "@/paginae/Simpsons/Layaout.vue";
 import Circa from "@/paginae/Simpsons/Circa.vue";
 import Colectione from "@/paginae/Simpsons/Colectione.vue";
 import Character from "@/paginae/Simpsons/Character.vue";
+import canvas from "@/paginae/canvas/canvas.vue";
 export const router = createRouter ({
     //historio almacena el  historial de navegación url
     history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -15,6 +16,11 @@ export const router = createRouter ({
         path: '/',
         name: 'home',
         component: Domus
+      },
+      {
+        path: '/canvas',
+        name: 'Canvas',
+        component: canvas
       },
       {
         path: '/Pavlvs',
